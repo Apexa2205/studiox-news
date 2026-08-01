@@ -1,0 +1,1352 @@
+/* =====================================================
+   STUDIO X NEWS - MODERN NEWS PORTAL
+   Main Design System
+===================================================== */
+
+
+/* =====================
+   GLOBAL VARIABLES
+===================== */
+
+:root {
+
+    --primary: #D71920;
+    --secondary: #0056D2;
+    --dark: #111111;
+    --text: #333333;
+    --light: #f5f6fa;
+    --white: #ffffff;
+    --border: #e5e5e5;
+
+    --shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+
+    --transition:
+    all .3s ease;
+
+}
+
+
+
+/* =====================
+   RESET
+===================== */
+
+
+* {
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+
+html {
+
+    scroll-behavior:smooth;
+
+}
+
+
+
+body {
+
+    font-family:
+    'Inter',
+    sans-serif;
+
+    background:
+    var(--light);
+
+    color:
+    var(--text);
+
+    line-height:1.6;
+
+}
+
+
+
+img {
+
+    width:100%;
+    display:block;
+    object-fit:cover;
+
+}
+
+
+
+a {
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+
+
+ul {
+
+    list-style:none;
+
+}
+
+
+
+.container {
+
+    width:
+    min(1200px, 92%);
+
+    margin:auto;
+
+}
+
+
+
+
+h1,h2,h3,h4 {
+
+    font-family:
+    'Poppins',
+    sans-serif;
+
+    color:
+    var(--dark);
+
+}
+
+
+
+
+
+/* =====================================================
+   TOP BAR
+===================================================== */
+
+
+.top-bar {
+
+    background:
+    var(--dark);
+
+    color:
+    #fff;
+
+    font-size:14px;
+
+}
+
+
+
+.top-container {
+
+    display:flex;
+
+    justify-content:
+    space-between;
+
+    align-items:center;
+
+    padding:
+    10px 0;
+
+}
+
+
+
+.top-links {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+
+
+.top-links a {
+
+    color:#ddd;
+
+    transition:
+    var(--transition);
+
+}
+
+
+.top-links a:hover {
+
+    color:
+    #fff;
+
+}
+
+
+
+.social {
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+
+.header {
+
+    background:
+    var(--white);
+
+    padding:
+    20px 0;
+
+}
+
+
+
+.header-wrapper {
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:
+    space-between;
+
+}
+
+
+
+.logo {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:5px;
+
+    font-size:28px;
+
+    font-weight:800;
+
+    letter-spacing:-1px;
+
+}
+
+
+
+.logo strong {
+
+    background:
+    var(--primary);
+
+    color:#fff;
+
+    padding:
+    0 8px;
+
+    border-radius:5px;
+
+}
+
+
+
+.header-ad {
+
+    height:70px;
+
+    width:400px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#eee;
+
+    color:#777;
+
+    font-size:13px;
+
+}
+
+
+
+
+.header-actions {
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+
+
+.header-actions button {
+
+    width:40px;
+
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:
+    var(--light);
+
+    transition:
+    var(--transition);
+
+}
+
+
+
+.header-actions button:hover {
+
+    background:
+    var(--primary);
+
+    color:#fff;
+
+}
+
+
+
+
+.menu-btn {
+
+    display:none;
+
+}
+
+
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+
+.navigation {
+
+    background:
+    var(--primary);
+
+}
+
+
+
+.nav-menu {
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+}
+
+
+
+.nav-menu li a {
+
+    color:#fff;
+
+    font-weight:600;
+
+    display:block;
+
+    padding:
+    16px 0;
+
+    position:relative;
+
+}
+
+
+
+.nav-menu li a::after {
+
+    content:"";
+
+    position:absolute;
+
+    bottom:10px;
+
+    left:0;
+
+    width:0;
+
+    height:2px;
+
+    background:#fff;
+
+    transition:.3s;
+
+}
+
+
+
+.nav-menu li a:hover::after {
+
+    width:100%;
+
+}
+
+
+
+
+
+/* =====================================================
+   BREAKING NEWS
+===================================================== */
+
+
+.breaking {
+
+    background:#fff;
+
+    border-bottom:
+    1px solid var(--border);
+
+}
+
+
+
+.breaking-wrapper {
+
+    display:flex;
+
+    overflow:hidden;
+
+}
+
+
+
+.breaking-title {
+
+    background:
+    var(--primary);
+
+    color:#fff;
+
+    padding:
+    12px 20px;
+
+    font-weight:700;
+
+    white-space:nowrap;
+
+}
+
+
+
+.ticker {
+
+    padding:
+    12px 20px;
+
+    overflow:hidden;
+
+}
+
+
+
+.ticker p {
+
+    animation:
+    ticker 18s linear infinite;
+
+    white-space:nowrap;
+
+}
+
+
+
+@keyframes ticker {
+
+
+from {
+
+transform:translateX(100%);
+
+}
+
+
+to {
+
+transform:translateX(-100%);
+
+}
+
+
+}
+
+
+
+
+
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+
+.hero {
+
+    padding:
+    40px 0;
+
+}
+
+
+
+.hero-grid {
+
+    display:grid;
+
+    grid-template-columns:
+    2fr 1fr;
+
+    gap:25px;
+
+}
+
+
+
+
+.main-story {
+
+    height:500px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:15px;
+
+}
+
+
+
+.main-story img {
+
+    height:100%;
+
+}
+
+
+
+.main-story::after {
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+    transparent,
+    rgba(0,0,0,.85)
+    );
+
+}
+
+
+
+
+.overlay {
+
+    position:absolute;
+
+    bottom:30px;
+
+    left:30px;
+
+    color:white;
+
+    z-index:2;
+
+}
+
+
+
+.overlay h1 {
+
+    color:#fff;
+
+    font-size:38px;
+
+    line-height:1.2;
+
+    margin:10px 0;
+
+}
+
+
+
+.category {
+
+    background:
+    var(--primary);
+
+    color:white;
+
+    padding:
+    5px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+
+
+
+
+
+
+.side-stories {
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+.side-stories article {
+
+    background:#fff;
+
+    display:flex;
+
+    gap:15px;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    box-shadow:
+    var(--shadow);
+
+}
+
+
+
+.side-stories img {
+
+    width:120px;
+
+    height:90px;
+
+    border-radius:10px;
+
+}
+
+
+
+.side-stories span {
+
+    color:
+    var(--primary);
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+
+
+
+
+
+/* =====================================================
+   SECTIONS
+===================================================== */
+
+
+.section {
+
+    padding:
+    40px 0;
+
+}
+
+
+
+.section-header {
+
+    display:flex;
+
+    justify-content:
+    space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.section-header h2,
+.category-section h2,
+.video-section h2 {
+
+    font-size:30px;
+
+}
+
+
+
+.section-header a {
+
+    color:
+    var(--primary);
+
+    font-weight:700;
+
+}
+
+
+
+
+
+/* =====================================================
+   NEWS CARDS
+===================================================== */
+
+
+.news-grid {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.news-card {
+
+    background:#fff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:
+    var(--shadow);
+
+    transition:
+    var(--transition);
+
+}
+
+
+
+.news-card:hover {
+
+    transform:
+    translateY(-8px);
+
+}
+
+
+
+.news-card img {
+
+    height:220px;
+
+}
+
+
+
+.news-card .content {
+
+    padding:20px;
+
+}
+
+
+
+.news-card span {
+
+    color:
+    var(--primary);
+
+    font-weight:700;
+
+    font-size:14px;
+
+}
+
+
+
+.news-card h3 {
+
+    margin:
+    10px 0;
+
+}
+
+
+
+
+
+/* =====================================================
+   CATEGORY BOXES
+===================================================== */
+
+
+.category-section {
+
+    background:#fff;
+
+    padding:
+    60px 0;
+
+}
+
+
+
+.category-grid {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+
+
+.category-grid div {
+
+    background:
+    var(--light);
+
+    text-align:center;
+
+    padding:
+    35px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+
+
+.category-grid i {
+
+    font-size:40px;
+
+    color:
+    var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+
+
+.category-grid div:hover {
+
+    background:
+    var(--primary);
+
+    color:#fff;
+
+}
+
+
+
+.category-grid div:hover i,
+.category-grid div:hover h3 {
+
+    color:#fff;
+
+}
+
+
+
+
+
+/* =====================================================
+   VIDEO
+===================================================== */
+
+
+.video-section {
+
+    padding:
+    60px 0;
+
+}
+
+
+
+.video-card {
+
+    position:relative;
+
+    background:#fff;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+
+
+.video-card button {
+
+    position:absolute;
+
+    top:40%;
+
+    left:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:
+    var(--primary);
+
+    color:#fff;
+
+    font-size:25px;
+
+}
+
+
+
+
+
+/* =====================================================
+   NEWSLETTER
+===================================================== */
+
+
+.newsletter {
+
+    background:
+    var(--dark);
+
+    color:white;
+
+    padding:
+    70px 0;
+
+    text-align:center;
+
+}
+
+
+
+.newsletter h2 {
+
+    color:#fff;
+
+}
+
+
+
+.newsletter form {
+
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+.newsletter input {
+
+    width:350px;
+
+    padding:
+    15px;
+
+    border:none;
+
+}
+
+
+
+.newsletter button {
+
+    background:
+    var(--primary);
+
+    color:#fff;
+
+    border:none;
+
+    padding:
+    15px 30px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+
+footer {
+
+    background:
+    #090909;
+
+    color:#aaa;
+
+    padding:
+    60px 0 0;
+
+}
+
+
+
+.footer-grid {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:40px;
+
+}
+
+
+
+footer h3,
+footer h4 {
+
+    color:#fff;
+
+    margin-bottom:15px;
+
+}
+
+
+
+footer a {
+
+    display:block;
+
+    margin-bottom:8px;
+
+}
+
+
+
+.copyright {
+
+    margin-top:40px;
+
+    padding:
+    20px;
+
+    text-align:center;
+
+    border-top:
+    1px solid #333;
+
+}
+
+
+
+
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+
+.news-card,
+.category-grid div {
+
+    animation:
+    fadeUp .6s ease;
+
+}
+
+
+
+@keyframes fadeUp {
+
+
+from {
+
+opacity:0;
+
+transform:
+translateY(30px);
+
+}
+
+
+to {
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+
+}
+
+/* ===============================
+   JAVASCRIPT COMPONENT STYLES
+================================ */
+
+
+.sticky {
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+z-index:999;
+
+box-shadow:
+0 5px 20px rgba(0,0,0,.1);
+
+animation:
+slideDown .3s ease;
+
+}
+
+
+
+@keyframes slideDown{
+
+from{
+
+transform:translateY(-100%);
+
+}
+
+to{
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+
+.dark-mode {
+
+background:#111;
+
+color:#ddd;
+
+}
+
+
+
+.dark-mode .header,
+.dark-mode .news-card,
+.dark-mode .side-stories article,
+.dark-mode .category-section {
+
+background:#1b1b1b;
+
+}
+
+
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4 {
+
+color:white;
+
+}
+
+
+
+
+.search-popup {
+
+position:fixed;
+
+inset:0;
+
+background:
+rgba(0,0,0,.8);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+z-index:9999;
+
+}
+
+
+
+.search-container {
+
+background:white;
+
+padding:40px;
+
+width:90%;
+
+max-width:500px;
+
+border-radius:15px;
+
+text-align:center;
+
+}
+
+
+
+.search-container input {
+
+width:100%;
+
+padding:15px;
+
+margin:20px 0;
+
+border:1px solid #ddd;
+
+}
+
+
+
+.search-submit {
+
+background:#D71920;
+
+color:white;
+
+padding:12px 30px;
+
+border:none;
+
+cursor:pointer;
+
+}
+
+
+
+.close-search {
+
+float:right;
+
+border:none;
+
+background:none;
+
+font-size:20px;
+
+}
+
+
+
+
+
+.news-card,
+.category-grid div,
+.video-card {
+
+opacity:0;
+
+transform:translateY(30px);
+
+transition:.6s ease;
+
+}
+
+
+
+.news-card.show,
+.category-grid div.show,
+.video-card.show {
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+.main-story img,
+.overlay h1,
+.overlay p,
+.overlay .category {
+    transition: opacity 0.5s ease;
+}
+
+.overlay {
+    transition: opacity 0.5s ease;
+}
